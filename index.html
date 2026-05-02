@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Independent Thinker | Break the Cycle</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #050505; color: #fff; overflow-x: hidden; }
+        
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, #1e293b 0%, #050505 100%);
+        }
+
+        .rejection-box {
+            background: #0f172a;
+            border-left: 4px solid #ef4444;
+            box-shadow: 0 0 50px rgba(239, 68, 68, 0.1);
+        }
+
+        .card-glass {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .card-glass:hover {
+            background: rgba(255, 255, 255, 0.07);
+            transform: translateY(-10px);
+            border-color: #3b82f6;
+        }
+
+        .text-glow { text-shadow: 0 0 20px rgba(59, 130, 246, 0.5); }
+
+        @keyframes scanline {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(100%); }
+        }
+        .scanner {
+            position: absolute; width: 100%; height: 2px; background: rgba(59, 130, 246, 0.5);
+            animation: scanline 3s linear infinite;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <nav class="fixed w-full z-50 py-6 px-10 flex justify-between items-center backdrop-blur-md">
+        <div class="text-xl font-bold tracking-widest text-blue-500">UNLEARN<span class="text-white">LABS</span></div>
+        <div class="hidden md:flex gap-10 text-sm uppercase tracking-widest font-semibold text-gray-400">
+            <a href="#problem" class="hover:text-white transition">The Rejection</a>
+            <a href="#awareness" class="hover:text-white transition">Awareness</a>
+            <a href="#action" class="hover:text-white transition">The Shift</a>
+        </div>
+        <button class="border border-blue-500 px-6 py-2 rounded-full text-sm font-bold hover:bg-blue-500 transition">BECOME A THINKER</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col justify-center items-center px-6 pt-20 hero-gradient relative overflow-hidden">
+        <div class="scanner opacity-20"></div>
+        
+        <div class="max-w-4xl text-center relative z-10">
+            <h2 class="text-blue-400 font-bold tracking-[0.3em] mb-4 uppercase text-sm animate-pulse">The 2025 Employability Crisis</h2>
+            <h1 class="text-5xl md:text-8xl font-extrabold mb-8 leading-tight">
+                Memorized the <span class="text-blue-500">Answers.</span><br>
+                Failed the <span class="text-red-500 italic">Interview.</span>
+            </h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-12">
+                We are producing "Human Wikipedias" in an age of AI. Schools teach students to store data, but the industry demands they solve chaos.
+            </p>
+            <div class="flex flex-col md:flex-row gap-6 justify-center">
+                <a href="#problem" class="bg-blue-600 text-white px-10 py-5 rounded-2xl font-bold text-lg hover:bg-blue-500 shadow-lg shadow-blue-500/20 transition-all">Watch the Reality</a>
+                <a href="#action" class="bg-white/5 border border-white/10 text-white px-10 py-5 rounded-2xl font-bold text-lg hover:bg-white/10 transition-all">How to Fix Education</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Rejection Reality (Focus Point) -->
+    <section id="problem" class="py-32 px-6 bg-[#050505]">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div class="rejection-box p-8 md:p-12 rounded-r-3xl relative overflow-hidden">
+                <div class="absolute top-4 right-4 text-red-500/20 font-black text-6xl italic leading-none">VOID</div>
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                    <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                    <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                    <span class="ml-4 text-xs text-gray-500 font-mono italic">Incoming_Mail_RE_Application.pdf</span>
+                </div>
+                <div class="font-mono text-sm md:text-base leading-relaxed text-gray-300">
+                    <p class="mb-4">Subject: Your Application Status</p>
+                    <p class="mb-6">Dear Candidate,</p>
+                    <p class="mb-4">We reviewed your impressive GPA of 4.0. You have successfully memorized every formula in our industry. </p>
+                    <p class="mb-4 text-white font-bold bg-red-500/10 p-4">However, when asked to solve a problem we haven't seen before, you waited for a textbook that doesn't exist.</p>
+                    <p class="mb-6">We are not looking for someone who knows the past. We need someone who can invent the future. We will not be moving forward.</p>
+                    <p class="text-gray-500">Regards,<br>Global Innovation Lead</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-4xl font-bold mb-6">Why they get rejected.</h3>
+                <p class="text-gray-400 mb-8 text-lg">
+                    This isn't just one student. This is a global epidemic affecting children, foreign students, and local graduates alike. 
+                </p>
+                <div class="space-y-6">
+                    <div class="flex gap-6 items-start">
+                        <div class="w-12 h-12 rounded-xl bg-blue-500/10 flex items-center justify-center shrink-0 border border-blue-500/30">
+                            <i class="fa-solid fa-brain text-blue-500"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">The "Template" Brain</h4>
+                            <p class="text-gray-500 text-sm mt-1">Students are trained to follow steps, but real-world problems don't have instructions.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6 items-start">
+                        <div class="w-12 h-12 rounded-xl bg-red-500/10 flex items-center justify-center shrink-0 border border-red-500/30">
+                            <i class="fa-solid fa-earth-asia text-red-500"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">The Foreign Struggle</h4>
+                            <p class="text-gray-500 text-sm mt-1">International students often face a "Double Wall"—trying to translate rote learning into a creative-first economy.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Solution Path (Role Based) -->
+    <section id="action" class="py-32 bg-zinc-950 px-6 relative">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl md:text-5xl font-extrabold mb-4">Building the New Mindset</h2>
+                <p class="text-gray-400">Three pillars to move from memorization to independent thinking.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- For The Teacher -->
+                <div class="card-glass p-10 rounded-3xl group">
+                    <div class="text-blue-500 text-xs font-black tracking-widest mb-4 uppercase">The Architect (Teacher)</div>
+                    <h3 class="text-2xl font-bold mb-6 group-hover:text-blue-400 transition">Destroy the Answer Key</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-8">Stop rewarding the "Correct" answer. Start rewarding the "Brilliant" question. Pivot from lectures to Socratic debate.</p>
+                    <ul class="text-xs space-y-3 text-gray-500">
+                        <li><i class="fa-solid fa-circle-check text-blue-500 mr-2"></i> Case-based assessments</li>
+                        <li><i class="fa-solid fa-circle-check text-blue-500 mr-2"></i> Unstructured problem-solving</li>
+                        <li><i class="fa-solid fa-circle-check text-blue-500 mr-2"></i> 0% weight on memorization</li>
+                    </ul>
+                </div>
+
+                <!-- For The Child/Student -->
+                <div class="card-glass p-10 rounded-3xl group scale-105 border-blue-500/50 shadow-2xl shadow-blue-500/10">
+                    <div class="text-emerald-400 text-xs font-black tracking-widest mb-4 uppercase">The Explorer (Student)</div>
+                    <h3 class="text-2xl font-bold mb-6 group-hover:text-emerald-400 transition">Think, Don't Store</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-8">You aren't a hard drive. You are a processor. Learn how to break a big problem into tiny, solvable pieces.</p>
+                    <ul class="text-xs space-y-3 text-gray-500">
+                        <li><i class="fa-solid fa-circle-check text-emerald-500 mr-2"></i> First-Principles thinking</li>
+                        <li><i class="fa-solid fa-circle-check text-emerald-500 mr-2"></i> Curiosity over Compliance</li>
+                        <li><i class="fa-solid fa-circle-check text-emerald-500 mr-2"></i> Project-based portfolio</li>
+                    </ul>
+                </div>
+
+                <!-- For The Global Education -->
+                <div class="card-glass p-10 rounded-3xl group">
+                    <div class="text-purple-400 text-xs font-black tracking-widest mb-4 uppercase">The Visionary (Foreign)</div>
+                    <h3 class="text-2xl font-bold mb-6 group-hover:text-purple-400 transition">Global Adaptability</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-8">Adapting to modern education means unlearning the "Quiet Classroom" culture. Engage, argue, and challenge the status quo.</p>
+                    <ul class="text-xs space-y-3 text-gray-500">
+                        <li><i class="fa-solid fa-circle-check text-purple-500 mr-2"></i> Creative communication</li>
+                        <li><i class="fa-solid fa-circle-check text-purple-500 mr-2"></i> Adaptive problem solving</li>
+                        <li><i class="fa-solid fa-circle-check text-purple-500 mr-2"></i> Cultural intelligence</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awareness/Call to Action -->
+    <section class="py-32 px-6 text-center">
+        <div class="max-w-4xl mx-auto p-16 rounded-[4rem] bg-gradient-to-b from-blue-600 to-blue-900 shadow-2xl relative overflow-hidden">
+            <div class="absolute inset-0 opacity-10">
+                <svg width="100%" height="100%"><rect width="100%" height="100%" fill="url(#grid)"/></svg>
+            </div>
+            <h2 class="text-4xl md:text-6xl font-black mb-8 leading-tight">Ready to stop the <br>Rejection Cycle?</h2>
+            <p class="text-blue-100 mb-12 text-lg">Join 50k+ Educators and Students redefining what it means to be "Qualified."</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <input type="email" placeholder="Enter your email" class="px-8 py-5 rounded-2xl bg-white text-black w-full md:w-80 outline-none">
+                <button class="bg-black text-white px-10 py-5 rounded-2xl font-bold hover:scale-105 transition-transform">Get the Framework</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-600 text-xs uppercase tracking-widest">
+        &copy; 2025 UnlearnLabs — Rethinking the Human Mind
+    </footer>
+
+</body>
+</html>
